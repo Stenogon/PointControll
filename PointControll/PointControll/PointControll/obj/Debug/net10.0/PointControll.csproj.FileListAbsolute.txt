@@ -1,0 +1,15 @@
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\bin\Debug\net10.0\PointControll.exe
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\bin\Debug\net10.0\PointControll.deps.json
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\bin\Debug\net10.0\PointControll.runtimeconfig.json
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\bin\Debug\net10.0\PointControll.dll
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\bin\Debug\net10.0\PointControll.pdb
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\obj\Debug\net10.0\PointControll.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\obj\Debug\net10.0\PointControll.AssemblyInfoInputs.cache
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\obj\Debug\net10.0\PointControll.AssemblyInfo.cs
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\obj\Debug\net10.0\PointControll.csproj.CoreCompileInputs.cache
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\obj\Debug\net10.0\PointControll.sourcelink.json
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\obj\Debug\net10.0\PointControll.dll
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\obj\Debug\net10.0\refint\PointControll.dll
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\obj\Debug\net10.0\PointControll.pdb
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\obj\Debug\net10.0\PointControll.genruntimeconfig.cache
+C:\Users\opilane\source\repos\PointControll\PointControll\PointControll\PointControll\obj\Debug\net10.0\ref\PointControll.dll
