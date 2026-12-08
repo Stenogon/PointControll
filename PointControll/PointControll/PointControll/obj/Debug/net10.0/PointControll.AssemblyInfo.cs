@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PointControll")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d86f6a1ace8e56ec1bbca00a6fd6d7bd1b2f0475")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9196cba3b2812ee60ae45bd136793e29aa529cbb")]
 [assembly: System.Reflection.AssemblyProductAttribute("PointControll")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PointControll")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
